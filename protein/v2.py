@@ -1,6 +1,7 @@
 """v2 — grounded pipeline. parse (LLM) -> ground (DB) -> compute (Python).
 
-The model only identifies items. Protein numbers come from Open Food Facts.
+The model only identifies items. Protein numbers come from the curated
+verified DB first (USDA values), with Open Food Facts as a cached fallback.
 The sum is deterministic Python. `no_hit` items are flagged, not guessed.
 """
 from __future__ import annotations
